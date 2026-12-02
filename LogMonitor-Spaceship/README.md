@@ -1,0 +1,1 @@
+We created a Log monitoring application that detects errors in a spaceship. Stores those errors in a database, once theirs a certain amount of issues in that database(5), an email is going to be sent to me.
